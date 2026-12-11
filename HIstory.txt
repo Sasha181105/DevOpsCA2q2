@@ -1,0 +1,90 @@
+    1  ls
+    2  history > historytest.txt
+    3  cat historytest.txt
+    4  rm historytest.txt
+    5  clr
+    6  cls
+    7  clear
+    8  git clone https://github.com/pearse1104/devopsCA2q1.git
+    9  cd devopsCA2q1
+   10  ls
+   11  git clone https://github.com/Sasha181105/DevOpsCA2q1.git
+   12  cp cicd.yml index.html DevOpsCA2q1
+   13  cd ..
+   14  cd DevOpsCA2q1
+   15  ls
+   16  cd devopsCA2q1
+   17  ls
+   18  rm -rf devopsCA2q1
+   19  ls
+   20  cd
+   21  git clone https://github.com/Sasha181105/DevOpsCA2q1.git
+   22  ls
+   23  cd devopsCA2q1
+   24  ls
+   25  cp cicd.yml index.html DevOpsCA2q1
+   26  cd ..
+   27  cd DevOpsCA2q1
+   28  ls
+   29  cd ..
+   30  cd devopsCA2q1
+   31  ls
+   32  rm -rf DevOpsCA2q1
+   33  ls
+   34  cp cicd.yml index.html ~/DevOpsCA2q1/
+   35  cd ..
+   36  cd DevOpsCA2q1
+   37  ls
+   38  git add .
+   39  git commit -m "2 files"
+   40  git push
+   41  whoami > Me.txt
+   42  history > History.txt
+   43  git add .
+   44  git commit -m "History & whoami"
+   45  git push
+   46  te mode 100644 Me.txt
+   47  danilenkoa1811@cloudshell:~/DevOpsCA2q1 (clever-form-453310-t6)$ git push
+   48  To https://github.com/Sasha181105/DevOpsCA2q1.git
+   49  error: failed to push some refs to 'https://github.com/Sasha181105/DevOpsCA2q1.git'
+   50  hint: Updates were rejected because the remote contains work that you do not
+   51  hint: have locally. This is usually caused by another repository pushing to
+   52  hint: the same ref. If you want to integrate the remote changes, use
+   53  hint: 'git pull' before pushing again.
+   54  hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+   55  danilenkoa1811@cloudshell:~/DevOpsCA2q1 (clever-form-453310-t6)$
+   56  git pull origin main --rebase
+   57  git push origin main
+   58  cd ..
+   59  git clone https://github.com/pearse1104/devopsCA2q2.git
+   60  git clone https://github.com/Sasha181105/DevOpsCA2q2.git
+   61  ls
+   62  cd devopsCA2q2
+   63  ls
+   64  cp bash-ci.yml hello.sh index.html ~/DevOpsCA2q2/
+   65  cd ..
+   66  cd DevOpsCA2q2
+   67  ls
+   68  git add .
+   69  git commit -m "first push"
+   70  git push
+   71  cat index.html
+   72  cat hello.sh
+   73  git pull
+   74  git branch BASH_CI
+   75  git switch BASH_CI
+   76  nano hello.sh
+   77  git add .
+   78  git commit -m "change"
+   79  git push
+   80  git push origin BASH-CI
+   81  git push --set-upstream origin BASH_CI
+   82  git push -u origin BASH_CI
+   83  git checkout main
+   84  git pull origin main
+   85  git merge BASH_CI
+   86  git push origin main
+   87  git log --oneline --graph
+   88  gh run list
+   89  whoami > Me.txt
+   90  history > HIstory.txt
