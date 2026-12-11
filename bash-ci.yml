@@ -1,4 +1,8 @@
 
+on: 
+  push: 
+     branches:
+       -BASH-CI
 jobs:
   ci-bash:
     runs-on: ubuntu-latest
